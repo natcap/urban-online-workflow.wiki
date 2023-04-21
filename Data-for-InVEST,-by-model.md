@@ -27,9 +27,7 @@ Urban Cooling
 - [ ] buildings vector
 - [ ] energy consumption table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/building_energy_table_bioregions.csv. Varies by bioregion.
-- [ ] cc albedo weight
-- [ ] cc eti weight
-- [ ] cc shade weight
+- [ ] cc: albedo weight, eti weight, shade weight
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/configs/inputs_config.yaml
 ```
 cc method:
