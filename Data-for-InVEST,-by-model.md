@@ -39,6 +39,7 @@ cc method:
 - [ ] green area cooling distance
 - [x] landcover raster
 - [ ] evapotranspiration raster
+  - `source: /Users/cnootenboom/Library/CloudStorage/GoogleDrive-cnootenb@umn.edu/Shared drives/Urban Workflow/Data/CGIAR_et0_annual_epsg_4326.tif # Annual`
 - [ ] t_air average radius
 - [ ] reference temperature
 - [ ] UHI max number
