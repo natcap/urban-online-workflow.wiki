@@ -30,6 +30,14 @@ Urban Cooling
 - [ ] cc albedo weight
 - [ ] cc eti weight
 - [ ] cc shade weight
+  - https://github.com/chrisnootenboom/urban-workflow/blob/master/configs/inputs_config.yaml
+```
+cc method:
+  method: factors
+  shade: 0.6
+  albedo: 0.2
+  eti: 0.2
+```
 - [ ] green area cooling distance
 - [x] landcover raster
 - [ ] evapotranspiration raster
