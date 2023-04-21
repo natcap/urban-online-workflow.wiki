@@ -24,7 +24,7 @@ Urban Cooling
 - [ ] average relative humidity number
 - [ ] biophysical table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/ucm_nlcd_bioregions.csv Maps to NLCD. Varies by bioregion.
-- [ ] buildings vector
+- [ ] buildings vector (optional) I don't think this is present in Chris's workflow, though the energy consumption table is, and I think those two inputs work together.
 - [ ] energy consumption table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/building_energy_table_bioregions.csv. Varies by bioregion.
 - [ ] cc: albedo weight, eti weight, shade weight
