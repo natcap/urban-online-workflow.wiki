@@ -4,9 +4,9 @@ Pollination
 =======
 
 - [x] ~~farms vector~~ (optional). We probably will not include this, it would be site-specific data.
-- [ ] guild table
+- [x] guild table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/pollination_3_8_0_guilds_bioregions.csv Includes one "general" species. Values vary by bioregion.
-- [ ] landcover biophysical table
+- [x] landcover biophysical table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/pollination_3_8_0_pollinators__nlcd_bioregions.csv Maps to NLCD classes. Values vary by bioregion.
 - [x] landcover raster
 
@@ -14,7 +14,7 @@ Carbon
 =====
 
 - [x] landcover raster
-- [ ] carbon pools table
+- [x] carbon pools table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/urban_carbon_nlcd_bioregions.csv This table maps to NLCD classes (perfect) and has values that vary by bioregion, so is not quite ready to use as-is. 
 
 Urban Cooling
@@ -22,10 +22,10 @@ Urban Cooling
 
 - [ ] aoi vector
 - [ ] average relative humidity number
-- [ ] biophysical table
+- [x] biophysical table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/ucm_nlcd_bioregions.csv Maps to NLCD. Varies by bioregion.
 - [ ] buildings vector (optional) I don't think this is present in Chris's workflow, though the energy consumption table is, and I think those two inputs work together.
-- [ ] energy consumption table
+- [x] energy consumption table
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/naturban/data/parameters/building_energy_table_bioregions.csv. Varies by bioregion.
 - [ ] cc: albedo weight, eti weight, shade weight
   - https://github.com/chrisnootenboom/urban-workflow/blob/master/configs/inputs_config.yaml
