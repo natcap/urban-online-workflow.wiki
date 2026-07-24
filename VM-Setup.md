@@ -1,4 +1,11 @@
-Urban Online VM Hosting Info
+## Certbot renewal process
+* The scripts/renew-cert.sh script is run as a cron job on the 15th of every month. **If the website shows that the certificate expired, try just restarting the VM because the certificate was probably renewed**, but the new one not loaded, or something like that. Currently a log is being saved in ddenu/renew-cert.log.
+* Command for renewing cert. Use --dry-run flag when testing.
+  * NOTE: things get tricky if the cert has already expired, because the urban online server is set up to redirect over https, which doesn’t work with an expired cert! SO, one sure fire way around this is to comment out everything in the nginx.conf file related to SSL and all other servers besides http / 80. 
+  * BUT, I think just commenting out all SSL related things in the https / 443 server block should also work. Remember to do a docker compose up –build so the config changes take place.
+  * ALSO, since we are redirecting to https / 443, I needed to put the location /.well-known/acme-challenge/ block in the 443 server block too.
+  * `docker compose run --rm certbot certonly --force-renew --webroot --webroot-path /var/www/certbot/ -d urbanonline.naturalcapitalproject.org`
+  * Simulate certbot challenge for testing
 
 ## Current set up:
 1. Manually create a linux VM in google cloud
@@ -58,16 +65,6 @@ docker compose --profile prod up --remove-orphans --force-recreate --build
 ```
 * To re-run the script manually when SSH’d in call sudo google_metadata_script_runner startup
 * To look at the log of the start script when SSH’d in call sudo journalctl -u google-startup-scripts.service 
-
-## Certbot renewal process
-* The scripts/renew-cert.sh script is run as a cron job on the 15th of every month. If the website shows that the certificate expired, try just restarting the VM because the certificate was probably renewed, but the new one not loaded, or something like that. Currently a log is being saved in ddenu/renew-cert.log.
-* Command for renewing cert. Use --dry-run flag when testing.
-  * NOTE: things get tricky if the cert has already expired, because the urban online server is set up to redirect over https, which doesn’t work with an expired cert! SO, one sure fire way around this is to comment out everything in the nginx.conf file related to SSL and all other servers besides http / 80. 
-  * BUT, I think just commenting out all SSL related things in the https / 443 server block should also work. Remember to do a docker compose up –build so the config changes take place.
-  * ALSO, since we are redirecting to https / 443, I needed to put the location /.well-known/acme-challenge/ block in the 443 server block too.
-  * `docker compose run --rm certbot certonly --force-renew --webroot --webroot-path /var/www/certbot/ -d urbanonline.naturalcapitalproject.org`
-  * Simulate certbot challenge for testing
-
 
 
 ## Backup plan for VM and DB:
